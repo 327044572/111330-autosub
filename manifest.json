@@ -1,0 +1,13 @@
+{
+  "id": "com.111330.autosub",
+  "name": "视频自动转字幕工坊",
+  "version": "1.0.1",
+  "description": "纯本地离线语音打轴 + 多引擎转字幕 + 字幕压制工坊：基于 FFmpeg 与纯 JS 能量/过零率 VAD 算法离线生成精确语音时间轴，支持粘贴台词一键对齐、本机 Whisper CLI 自动检测与 OpenAI 兼容语音转文字 API、SRT/ASS/VTT/LRC/TXT 格式互转与双语字幕合并，以及一键无损封装软字幕和自定义 ASS 样式硬字幕烧录。",
+  "author": "111330.com",
+  "homepage": "https://111330.com",
+  "icon": "icon.png",
+  "standalone": true,
+  "main": "main.js",
+  "minAppVersion": "2.13.0",
+  "permissions": []
+}

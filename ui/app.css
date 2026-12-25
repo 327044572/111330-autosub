@@ -1,0 +1,127 @@
+.as-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.as-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.as-meta-item strong {
+  color: var(--text-primary);
+}
+
+.as-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 10px 12px;
+  background: var(--bg-subtle);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+}
+
+.as-divider-v {
+  width: 1px;
+  height: 20px;
+  background: var(--border-color);
+}
+
+.as-table-wrap {
+  max-height: 460px;
+  overflow: auto;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.as-cue-table td {
+  padding: 6px 8px;
+}
+
+.as-cue-input {
+  height: 30px;
+  font-size: 12.5px;
+  padding: 0 8px;
+}
+
+.as-time-input {
+  height: 30px;
+  font-family: var(--mono);
+  font-size: 12px;
+  padding: 0 6px;
+}
+
+.as-style-panel {
+  padding: 14px;
+  border-radius: var(--radius-md);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+}
+
+.as-preview-stage {
+  position: relative;
+  height: 112px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 14px 20px;
+  overflow: hidden;
+  border: 1px solid #334155;
+}
+
+.as-preview-stage.align-top {
+  align-items: flex-start;
+}
+
+.as-preview-stage.align-mid {
+  align-items: center;
+}
+
+.as-preview-text {
+  text-align: center;
+  max-width: 92%;
+  padding: 4px 12px;
+  border-radius: 4px;
+  line-height: 1.35;
+}
+
+.as-preview-main {
+  font-weight: 700;
+  font-size: 20px;
+  color: #ffffff;
+}
+
+.as-preview-sec {
+  font-size: 15px;
+  color: #fde047;
+  margin-top: 2px;
+}
+
+.as-color-input {
+  padding: 2px 4px;
+  cursor: pointer;
+}
+
+.as-two-col {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 16px;
+}
+
+.as-cue-actions {
+  display: flex;
+  gap: 4px;
+  white-space: nowrap;
+}
